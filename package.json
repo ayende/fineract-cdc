@@ -1,0 +1,32 @@
+{
+  "name": "fineract-cdc",
+  "version": "1.0.0",
+  "description": "Fineract PostgreSQL to RavenDB Change Data Capture replicator",
+  "main": "dist/cdc2.js",
+  "types": "dist/cdc2.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/example-usage.js",
+    "dev": "ts-node src/example-usage.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "postgresql",
+    "ravendb",
+    "cdc",
+    "replication"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.11.3",
+    "pg-logical-replication": "^2.0.3",
+    "ravendb": "^7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/pg": "^8.10.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
